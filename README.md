@@ -1,32 +1,21 @@
-# SJC Leo Hub
+# Leo Club of St. Joseph's College website
 
-Official website and members' portal for the Leo Club of St. Joseph's College, District 306 D7.
+A responsive multi-page public website and a separate members portal shell.
 
-## Project structure
+## Public pages
+- `index.html` — Home
+- `about.html` — About Us
+- `projects.html` — Projects (publicly approved projects only)
+- `team.html` — Our Team
+- `contact.html` — Contact
 
-- `index.html` — public-facing website
-- `assets/site.css` — public website styles
-- `assets/site.js` — public website interactions
-- `portal/` — private members' portal
+## Assets and portal
+- `assets/` — shared styles, scripts and the official club badge (`leo-club-logo.webp`)
+- `portal/` — private portal front-end shell (authentication still needs Supabase configuration)
 - `supabase/schema.sql` — initial database schema
 
-## Local preview
-
-Open `index.html` in a browser, or use a local static server.
-
 ## GitHub Pages
-
-1. Upload the contents of this folder to the repository root.
-2. In GitHub, open **Settings → Pages**.
-3. Select **Deploy from a branch**, choose `main` and `/ (root)`.
-4. Save and wait for the deployment.
-
-The member portal is a scaffold only until Supabase authentication and role-based Row Level Security policies are configured. Do not publish private member data or credentials.
+Upload the contents of this folder to the root of your repository, preserving the folder structure. In Settings → Pages, deploy from the `main` branch and `/ (root)`.
 
 ## Before launch
-
-- Replace the placeholder contact email in `index.html`.
-- Add approved club photos and official branding assets.
-- Configure Supabase URL and publishable/anon key in `portal/portal.js`.
-- Complete and test role-based RLS policies before adding real member accounts.
-- Never put a Supabase service-role key or admin secret in frontend files.
+Replace the placeholder contact email in `contact.html` with the club's official email. The members portal is not yet connected to Supabase; do not treat the current login screen as production authentication.
